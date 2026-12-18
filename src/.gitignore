@@ -1,0 +1,22 @@
+# File compilati Java
+*.class
+*.jar
+out/
+bin/
+build/
+target/
+
+# File di dati generato localmente dall'app
+tasks.txt
+
+# Configurazioni IDE (IntelliJ, VS Code, Eclipse)
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# File di sistema (macOS e Windows)
+.DS_Store
+Thumbs.db
