@@ -13,14 +13,13 @@ Applicazione da riga di comando scritta in Java per gestire una lista di attivit
 ## Struttura del progetto
 
 ```text
-todo-list/
+ToDo/
 ├── .gitignore
 ├── README.md
 └── src/
-    └── todo/
-        ├── Main.java          # Menu interattivo e gestione input/output
-        ├── TodoManager.java   # Logica di gestione della lista in memoria
-        └── FileStorage.java   # Lettura, scrittura e apertura del file .txt
+    ├── Main.java          # Menu interattivo e gestione input/output
+    ├── TodoManager.java   # Logica di gestione della lista in memoria
+    └── FileStorage.java   # Lettura, scrittura e apertura del file .txt
 ```
 
 ## Requisiti
