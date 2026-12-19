@@ -31,8 +31,8 @@ ToDo/
 Apri il terminale nella cartella principale del progetto ed esegui:
 
 ```bash
-javac -d out src/todo/*.java
-java -cp out todo.Main
+javac -d out src/*.java
+java -cp out ToDo.Main
 ```
 
 Al primo avvio verrà creato automaticamente il file `tasks.txt` nella cartella principale.
